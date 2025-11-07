@@ -1,0 +1,1353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        
+
+// 221. What is the output for the below code?
+//          for(var a=25;"a" >= 1;a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 222. What is the output for the below code?
+//          for(var a=25;a >= "1";a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 223. What is the output for the below code?
+//          for(var a=25;"a" >= "1";a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 224. What is the output for the below code?
+//          for(var "a"=25;a > 1;a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 225. What is the output for the below code?
+//          for(var a="25";a > 1;a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 226. What is the output for the below code?
+//          for(var "a"="25";a > 1;a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 227. What is the output for the below code?
+//          for(var a=25;"a" > 1;a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 228. What is the output for the below code?
+//          for(var a=25;a > "1";a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 229. What is the output for the below code?
+//          for(var a=25;"a" > "1";a--){
+// 	        if(a%2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 230. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+
+// 231. What is the output for the below code?
+//          for(var a=1;a < 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 232. What is the output for the below code?
+//          for(var a=1;a >= 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 233. What is the output for the below code?
+//          for(var a=1;a > 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 234. What is the output for the below code?
+//          for(var "a"=1;a <= 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 235. What is the output for the below code?
+//          for(var a="1";a <= 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 236. What is the output for the below code?
+//          for(var "a"="1";a <= 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 237. What is the output for the below code?
+//          for(var a=1;"a" <= 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 238. What is the output for the below code?
+//          for(var a=1;a <= "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 239. What is the output for the below code?
+//          for(var a=1;"a" <= "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 240. What is the output for the below code?
+//          for(var a=1;"a" < 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 241. What is the output for the below code?
+//          for(var a=1;a < "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 242. What is the output for the below code?
+//          for(var a=1;"a" < "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 243. What is the output for the below code?
+//          for(var a=1;"a" >= 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 244. What is the output for the below code?
+//          for(var a=1;a >= "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 245. What is the output for the below code?
+//          for(var a=1;"a" >= "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 246. What is the output for the below code?
+//          for(var a=1;"a" > 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 247. What is the output for the below code?
+//          for(var a=1;a > "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 248. What is the output for the below code?
+//          for(var a=1;"a" > "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 249. What is the output for the below code?
+//          for(var a=1;"a" == 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 250. What is the output for the below code?
+//          for(var a=1;a == "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 251. What is the output for the below code?
+//          for(var a=1;"a" == "25";a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 252. What is the output for the below code?
+//          for(var a=1;a <= 25;++a){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 253. What is the output for the below code?
+//          for(var a=1;a <= 25;a=a+1){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 254. What is the output for the below code?
+//          for(var a=1;a <= 25;a += 1){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 255. What is the output for the below code?
+//          for(var a=1;a <= 25;a =+ 1){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 256. What is the output for the below code?
+//          for(var a=1;a <= 25;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 257. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+
+// 258. What is the output for the below code?
+//          for(var a=25;a >= 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 259. What is the output for the below code?
+//          for(var a=25;a > 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 260. What is the output for the below code?
+//          for(var "a"=25;a >= 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 261. What is the output for the below code?
+//          for(var a="25";a >= 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 262. What is the output for the below code?
+//          for(var "a"="25";a >= 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 263. What is the output for the below code?
+//          for(var a=25;"a" >= 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 264. What is the output for the below code?
+//          for(var a=25;a >= "1";a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 265. What is the output for the below code?
+//          for(var a=25;"a" >= "1";a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 266. What is the output for the below code?
+//          for(var "a"=25;a > 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 267. What is the output for the below code?
+//          for(var a="25";a > 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 268. What is the output for the below code?
+//          for(var "a"="25";a > 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 269. What is the output for the below code?
+//          for(var a=25;"a" > 1;a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 270. What is the output for the below code?
+//          for(var a=25;a > "1";a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 271. What is the output for the below code?
+//          for(var a=25;"a" > "1";a--){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 272. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 273. What is the output for the below code?
+//          for(var a=1;a < 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 274. What is the output for the below code?
+//          for(var a=1;a >= 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 275. What is the output for the below code?
+//          for(var a=1;a > 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 276. What is the output for the below code?
+//          for(var "a"=1;a <= 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 277. What is the output for the below code?
+//          for(var a="1";a <= 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 278. What is the output for the below code?
+//          for(var "a"="1";a <= 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 279. What is the output for the below code?
+//          for(var a=1;"a" <= 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 280. What is the output for the below code?
+//          for(var a=1;a <= "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 281. What is the output for the below code?
+//          for(var a=1;"a" <= "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 282. What is the output for the below code?
+//          for(var a=1;"a" < 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 283. What is the output for the below code?
+//          for(var a=1;a < "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 284. What is the output for the below code?
+//          for(var a=1;"a" < "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 285. What is the output for the below code?
+//          for(var a=1;"a" >= 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 286. What is the output for the below code?
+//          for(var a=1;a >= "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 287. What is the output for the below code?
+//          for(var a=1;"a" >= "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 288. What is the output for the below code?
+//          for(var a=1;"a" > 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 289. What is the output for the below code?
+//          for(var a=1;a > "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 290. What is the output for the below code?
+//          for(var a=1;"a" > "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 291. What is the output for the below code?
+//          for(var a=1;"a" == 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 292. What is the output for the below code?
+//          for(var a=1;a == "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 293. What is the output for the below code?
+//          for(var a=1;"a" == "25";a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 294. What is the output for the below code?
+//          for(var a=1;a <= 25;++a){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 295. What is the output for the below code?
+//          for(var a=1;a <= 25;a=a+1){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 296. What is the output for the below code?
+//          for(var a=1;a <= 25;a += 1){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 297. What is the output for the below code?
+//          for(var a=1;a <= 25;a =+ 1){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 298. What is the output for the below code?
+//          for(var a=1;a <= 25;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 299. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+
+// 300. What is the output for the below code?
+//          for(var a=25;a >= 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 301. What is the output for the below code?
+//          for(var a=25;a > 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 302. What is the output for the below code?
+//          for(var "a"=25;a >= 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 303. What is the output for the below code?
+//          for(var a="25";a >= 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 304. What is the output for the below code?
+//          for(var "a"="25";a >= 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 305. What is the output for the below code?
+//          for(var a=25;"a" >= 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 306. What is the output for the below code?
+//          for(var a=25;a >= "1";a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 307. What is the output for the below code?
+//          for(var a=25;"a" >= "1";a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 308. What is the output for the below code?
+//          for(var "a"=25;a > 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 309. What is the output for the below code?
+//          for(var a="25";a > 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 310. What is the output for the below code?
+//          for(var "a"="25";a > 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 311. What is the output for the below code?
+//          for(var a=25;"a" > 1;a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 312. What is the output for the below code?
+//          for(var a=25;a > "1";a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 313. What is the output for the below code?
+//          for(var a=25;"a" > "1";a--){
+// 	        if(2%a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 314. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 315. What is the output for the below code?
+//          for(var a=1;a < 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 316. What is the output for the below code?
+//          for(var a=1;a >= 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 317. What is the output for the below code?
+//          for(var a=1;a > 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 318. What is the output for the below code?
+//          for(var "a"=1;a <= 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 319. What is the output for the below code?
+//          for(var a="1";a <= 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 320. What is the output for the below code?
+//          for(var "a"="1";a <= 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 321. What is the output for the below code?
+//          for(var a=1;"a" <= 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 322. What is the output for the below code?
+//          for(var a=1;a <= "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 323. What is the output for the below code?
+//          for(var a=1;"a" <= "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 324. What is the output for the below code?
+//          for(var a=1;"a" < 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 325. What is the output for the below code?
+//          for(var a=1;a < "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 326. What is the output for the below code?
+//          for(var a=1;"a" < "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 327. What is the output for the below code?
+//          for(var a=1;"a" >= 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 328. What is the output for the below code?
+//          for(var a=1;a >= "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 329. What is the output for the below code?
+//          for(var a=1;"a" >= "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 330. What is the output for the below code?
+//          for(var a=1;"a" > 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 331. What is the output for the below code?
+//          for(var a=1;a > "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 332. What is the output for the below code?
+//          for(var a=1;"a" > "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 333. What is the output for the below code?
+//          for(var a=1;"a" == 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 334. What is the output for the below code?
+//          for(var a=1;a == "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 335. What is the output for the below code?
+//          for(var a=1;"a" == "25";a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 336. What is the output for the below code?
+//          for(var a=1;a <= 25;++a){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 337. What is the output for the below code?
+//          for(var a=1;a <= 25;a=a+1){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 338. What is the output for the below code?
+//          for(var a=1;a <= 25;a += 1){
+// 	        if(a%2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 339. What is the output for the below code?
+//          for(var a=1;a <= 25;a =+ 1){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 340. What is the output for the below code?
+//          for(var a=1;a <= 25;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 341. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+
+// 342. What is the output for the below code?
+//          for(var a=25;a >= 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 343. What is the output for the below code?
+//          for(var a=25;a > 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 344. What is the output for the below code?
+//          for(var "a"=25;a >= 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 345. What is the output for the below code?
+//          for(var a="25";a >= 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 346. What is the output for the below code?
+//          for(var "a"="25";a >= 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 347. What is the output for the below code?
+//          for(var a=25;"a" >= 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 348. What is the output for the below code?
+//          for(var a=25;a >= "1";a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 349. What is the output for the below code?
+//          for(var a=25;"a" >= "1";a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 350. What is the output for the below code?
+//          for(var "a"=25;a > 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 351. What is the output for the below code?
+//          for(var a="25";a > 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 352. What is the output for the below code?
+//          for(var "a"="25";a > 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 353. What is the output for the below code?
+//          for(var a=25;"a" > 1;a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 354. What is the output for the below code?
+//          for(var a=25;a > "1";a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 355. What is the output for the below code?
+//          for(var a=25;"a" > "1";a--){
+// 	        if(2%a !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 356. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 357. What is the output for the below code?
+//          for(var a=1;a < 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 358. What is the output for the below code?
+//          for(var a=1;a >= 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 359. What is the output for the below code?
+//          for(var a=1;a > 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 360. What is the output for the below code?
+//          for(var "a"=1;a <= 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 361. What is the output for the below code?
+//          for(var a="1";a <= 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 362. What is the output for the below code?
+//          for(var "a"="1";a <= 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 363. What is the output for the below code?
+//          for(var a=1;"a" <= 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 364. What is the output for the below code?
+//          for(var a=1;a <= "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 365. What is the output for the below code?
+//          for(var a=1;"a" <= "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 366. What is the output for the below code?
+//          for(var a=1;"a" < 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 367. What is the output for the below code?
+//          for(var a=1;a < "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 368. What is the output for the below code?
+//          for(var a=1;"a" < "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 369. What is the output for the below code?
+//          for(var a=1;"a" >= 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 370. What is the output for the below code?
+//          for(var a=1;a >= "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 371. What is the output for the below code?
+//          for(var a=1;"a" >= "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 372. What is the output for the below code?
+//          for(var a=1;"a" > 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 373. What is the output for the below code?
+//          for(var a=1;a > "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 374. What is the output for the below code?
+//          for(var a=1;"a" > "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 375. What is the output for the below code?
+//          for(var a=1;"a" == 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 376. What is the output for the below code?
+//          for(var a=1;a == "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 377. What is the output for the below code?
+//          for(var a=1;"a" == "25";a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 378. What is the output for the below code?
+//          for(var a=1;a <= 25;++a){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 379. What is the output for the below code?
+//          for(var a=1;a <= 25;a=a+1){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 380. What is the output for the below code?
+//          for(var a=1;a <= 25;a += 1){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 381. What is the output for the below code?
+//          for(var a=1;a <= 25;a =+ 1){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 382. What is the output for the below code?
+//          for(var a=1;a <= 25;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 383. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+
+// 384. What is the output for the below code?
+//          for(var a=25;a >= 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 385. What is the output for the below code?
+//          for(var a=25;a > 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 386. What is the output for the below code?
+//          for(var "a"=25;a >= 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 387. What is the output for the below code?
+//          for(var a="25";a >= 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 388. What is the output for the below code?
+//          for(var "a"="25";a >= 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 389. What is the output for the below code?
+//          for(var a=25;"a" >= 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 390. What is the output for the below code?
+//          for(var a=25;a >= "1";a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 391. What is the output for the below code?
+//          for(var a=25;"a" >= "1";a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 392. What is the output for the below code?
+//          for(var "a"=25;a > 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 393. What is the output for the below code?
+//          for(var a="25";a > 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 394. What is the output for the below code?
+//          for(var "a"="25";a > 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 395. What is the output for the below code?
+//          for(var a=25;"a" > 1;a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 396. What is the output for the below code?
+//          for(var a=25;a > "1";a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 397. What is the output for the below code?
+//          for(var a=25;"a" > "1";a--){
+// 	        if(a/2 != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 398. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 399. What is the output for the below code?
+//          for(var a=1;a < 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 400. What is the output for the below code?
+//          for(var a=1;a >= 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 401. What is the output for the below code?
+//          for(var a=1;a > 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 402. What is the output for the below code?
+//          for(var "a"=1;a <= 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 403. What is the output for the below code?
+//          for(var a="1";a <= 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 404. What is the output for the below code?
+//          for(var "a"="1";a <= 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 405. What is the output for the below code?
+//          for(var a=1;"a" <= 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 406. What is the output for the below code?
+//          for(var a=1;a <= "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 407. What is the output for the below code?
+//          for(var a=1;"a" <= "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 408. What is the output for the below code?
+//          for(var a=1;"a" < 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 409. What is the output for the below code?
+//          for(var a=1;a < "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 410. What is the output for the below code?
+//          for(var a=1;"a" < "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 411. What is the output for the below code?
+//          for(var a=1;"a" >= 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 412. What is the output for the below code?
+//          for(var a=1;a >= "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 413. What is the output for the below code?
+//          for(var a=1;"a" >= "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 414. What is the output for the below code?
+//          for(var a=1;"a" > 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 415. What is the output for the below code?
+//          for(var a=1;a > "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 416. What is the output for the below code?
+//          for(var a=1;"a" > "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 417. What is the output for the below code?
+//          for(var a=1;"a" == 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 418. What is the output for the below code?
+//          for(var a=1;a == "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 419. What is the output for the below code?
+//          for(var a=1;"a" == "25";a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 420. What is the output for the below code?
+//          for(var a=1;a <= 25;++a){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 421. What is the output for the below code?
+//          for(var a=1;a <= 25;a=a+1){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 422. What is the output for the below code?
+//          for(var a=1;a <= 25;a += 1){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 423. What is the output for the below code?
+//          for(var a=1;a <= 25;a =+ 1){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 424. What is the output for the below code?
+//          for(var a=1;a <= 25;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 425. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+
+// 426. What is the output for the below code?
+//          for(var a=25;a >= 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 427. What is the output for the below code?
+//          for(var a=25;a > 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 428. What is the output for the below code?
+//          for(var "a"=25;a >= 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 429. What is the output for the below code?
+//          for(var a="25";a >= 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 430. What is the output for the below code?
+//          for(var "a"="25";a >= 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 431. What is the output for the below code?
+//          for(var a=25;"a" >= 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 432. What is the output for the below code?
+//          for(var a=25;a >= "1";a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 433. What is the output for the below code?
+//          for(var a=25;"a" >= "1";a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 434. What is the output for the below code?
+//          for(var "a"=25;a > 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 435. What is the output for the below code?
+//          for(var a="25";a > 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 436. What is the output for the below code?
+//          for(var "a"="25";a > 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 437. What is the output for the below code?
+//          for(var a=25;"a" > 1;a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 438. What is the output for the below code?
+//          for(var a=25;a > "1";a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 439. What is the output for the below code?
+//          for(var a=25;"a" > "1";a--){
+// 	        if(a/2 !== 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 440. What is the output for the below code?
+//          for(var a=1;a <= 25;a++){
+// 	        if(2/a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 441. What is the output for the below code?
+//          for(var a=1;a < 25;a++){
+// 	        if(2/a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+// 442. What is the output for the below code?
+//          for(var a=1;a >= 25;a++){
+// 	        if(2/a != 0){
+// 	     console.log(a);
+// 	  }
+// 	}
+
+    </script>
+</body>
+</html>
